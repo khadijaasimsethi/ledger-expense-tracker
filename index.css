@@ -1,0 +1,75 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+
+:root {
+  --bg:       #0d0b1a;
+  --bg2:      #110e22;
+  --surface:  #1a1530;
+  --surface2: #201b3a;
+  --surface3: #2a2448;
+  --glass:    rgba(255,255,255,0.04);
+  --glass2:   rgba(255,255,255,0.07);
+  --border:   rgba(139,120,255,0.15);
+  --border2:  rgba(139,120,255,0.28);
+
+  --text:  #f0eeff;
+  --text2: #a89ec8;
+  --text3: #6b6188;
+
+  --purple:      #8b78ff;
+  --purple2:     #6c5ce7;
+  --purple-dim:  #3d3472;
+  --purple-glow: rgba(139,120,255,0.25);
+  --violet:      #a855f7;
+  --pink:        #e879a0;
+  --cyan:        #38bdf8;
+  --green:       #4ade80;
+  --amber:       #fbbf24;
+  --red:         #f87171;
+
+  --display: 'Plus Jakarta Sans', sans-serif;
+  --mono:    'JetBrains Mono', monospace;
+  --body:    'Plus Jakarta Sans', sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { font-size: 16px; scroll-behavior: smooth; }
+
+body {
+  font-family: var(--body);
+  font-weight: 400;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 20% -10%, rgba(108,92,231,0.18) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 40% at 80% 110%, rgba(168,85,247,0.12) 0%, transparent 55%);
+}
+
+
+input, select, textarea, button { font-family: inherit; color: inherit; }
+input[type="date"]::-webkit-calendar-picker-indicator { filter: invert(0.5) sepia(1) hue-rotate(220deg); cursor: pointer; }
+
+
+::-webkit-scrollbar        { width: 4px; height: 4px; }
+::-webkit-scrollbar-track  { background: var(--bg); }
+::-webkit-scrollbar-thumb  { background: var(--purple-dim); border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: var(--purple); }
+
+:focus-visible { outline: 2px solid var(--purple); outline-offset: 2px; }
+
+
+.glass {
+  background: var(--glass);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
